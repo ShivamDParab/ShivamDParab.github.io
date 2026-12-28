@@ -4,6 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shivam Parab — Full Stack Engineer</title>
+  <meta name="description" content="Shivam Parab, Full Stack Software Engineer in Mumbai building enterprise and IoT applications with .NET Core, React, TypeScript and Azure." />
+  <link rel="canonical" href="https://www.shivamparab.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.shivamparab.com/" />
+  <meta property="og:title" content="Shivam Parab — Full Stack Engineer" />
+  <meta property="og:description" content="Shivam Parab, Full Stack Software Engineer in Mumbai building enterprise and IoT applications with .NET Core, React, TypeScript and Azure." />
+  <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
@@ -100,6 +107,17 @@
       transition: background 0.2s, color 0.2s;
     }
     .nav-cta:hover { background: var(--accent); color: var(--bg); }
+
+    .nav-toggle {
+      display: none;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 8px 14px;
+      background: none;
+      border: 1px solid var(--border2);
+      color: var(--text);
+      cursor: pointer;
+    }
 
     /* ── HERO ── */
     .hero {
@@ -775,7 +793,18 @@
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
       nav { padding: 16px 24px; }
-      .nav-links { display: none; }
+      .nav-toggle { display: block; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%; left: 0; right: 0;
+        flex-direction: column;
+        gap: 0;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { display: block; padding: 14px 24px; font-size: 14px; }
       section { padding: 72px 24px; }
       .hero { padding: 0 24px 56px; }
       .hero-stats { display: none; }
@@ -793,7 +822,7 @@
   <!-- NAV -->
   <nav>
     <a href="#" class="nav-logo">SP<span>.</span></a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="nav-links">
       <li><a href="#about">about</a></li>
       <li><a href="#skills">skills</a></li>
       <li><a href="#experience">experience</a></li>
@@ -801,6 +830,7 @@
       <li><a href="#contact">contact</a></li>
     </ul>
     <a href="mailto:shivamparab21500@gmail.com" class="nav-cta">hire_me()</a>
+    <button type="button" class="nav-toggle" aria-controls="nav-links" aria-expanded="false">menu</button>
   </nav>
 
   <!-- HERO -->
@@ -1145,6 +1175,18 @@
   </footer>
 
   <script>
+    // Mobile menu
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.getElementById('nav-links');
+    const setMenu = (open) => {
+      links.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? 'close' : 'menu';
+    };
+    toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+    links.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+
     // Scroll reveal
     const reveals = document.querySelectorAll('.reveal');
     const observer = new IntersectionObserver((entries) => {
