@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Shivam Parab — Full Stack Engineer</title>
-  <meta name="description" content="Shivam Parab is a full stack engineer in Mumbai building real-time, IoT and cloud platforms with .NET Core, React, TypeScript and Azure." />
+  <title>Shivam Parab — Full Stack .NET Developer</title>
+  <meta name="description" content="Shivam Parab is a full stack .NET developer in Mumbai with 4+ years of building enterprise web applications, APIs and real-time data pipelines in C#, ASP.NET Core, React, TypeScript and Azure." />
   <meta name="theme-color" content="#07061a" />
   <link rel="canonical" href="https://www.shivamparab.com/" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.shivamparab.com/" />
-  <meta property="og:title" content="Shivam Parab — Full Stack Engineer" />
-  <meta property="og:description" content="I build software that sees trouble coming. Real-time, IoT and cloud platforms with .NET Core, React and Azure." />
+  <meta property="og:title" content="Shivam Parab — Full Stack .NET Developer" />
+  <meta property="og:description" content="I build software that sees trouble coming. Enterprise web applications, APIs and real-time data pipelines with ASP.NET Core, React and Azure." />
   <meta property="og:image" content="https://www.shivamparab.com/assets/social-preview.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="The name Shivam Parab in front of an electric motor glowing on a thermal camera" />
+  <meta property="og:image:alt" content="The name Shivam Parab in front of a computer chip glowing on a thermal camera" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <script type="application/ld+json">
@@ -24,11 +24,11 @@
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Shivam Parab",
-      "jobTitle": "Full Stack Software Engineer",
+      "jobTitle": "Full Stack .NET Developer",
       "url": "https://www.shivamparab.com/",
       "email": "mailto:shivamparab21500@gmail.com",
       "worksFor": { "@type": "Organization", "name": "WonderBiz Technologies Pvt. Ltd." },
-      "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Mumbai" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Smt. Indira Gandhi College of Engineering, Mumbai University" },
       "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN" },
       "sameAs": ["https://linkedin.com/in/shivam-parab", "https://github.com/ShivamDParab"]
     }
@@ -42,91 +42,81 @@
 </head>
 <body>
 
-  <a class="skip" href="#work">Skip to the work</a>
+  <a class="skip" href="#wonderbiz">Skip to the work</a>
 
   <!-- The pictures. Drawn by assets/site.js; everything they show is also said in the text. -->
   <div id="stage" aria-hidden="true">
     <canvas id="heat"></canvas>
     <canvas id="edges"></canvas>
+    <canvas id="lens"></canvas>
   </div>
 
   <header class="bar">
     <a class="who" href="#top">Shivam Parab</a>
     <nav aria-label="Sections">
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
+      <a href="#wonderbiz">Work</a>
+      <a href="#education">Education</a>
+      <a href="#timeline">Timeline</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
+  <!-- The camera's temperature scale, used as a map of the work. Shown by assets/site.js on wide screens. -->
+  <nav class="scale" id="scale" aria-label="Projects" hidden>
+    <a href="#platform"><span>Cloud platform</span></a>
+    <a href="#sealed"><span>Tenant provisioning</span></a>
+    <a href="#migrate"><span>Migration engine</span></a>
+    <a href="#predict"><span>MotorPredict</span></a>
+    <a href="#coverage"><span>Code coverage</span></a>
+  </nav>
+
   <main>
 
-    <!-- HERO -->
+    <!-- 1. WHO I AM -->
     <section class="beat hero" id="top">
       <div class="frame">
         <h1><span>Shivam</span> <span>Parab</span></h1>
         <div class="copy">
-          <p class="lead">I’m a full stack engineer in Mumbai. I&nbsp;build software that sees trouble coming.</p>
-          <p>4+ years on enterprise and IoT platforms with .NET Core, React and Azure. Open to full stack roles in Mumbai or remote in India.</p>
+          <p class="lead">I’m a full stack .NET developer in Mumbai. I&nbsp;build software that sees trouble coming.</p>
+          <p>4+ years of building enterprise web applications, APIs and real-time data pipelines with C#, ASP.NET Core, React and Azure. Open to full stack roles in Mumbai or remote in India.</p>
           <p class="actions">
-            <a class="button hot" href="#work">See the work</a>
-            <a class="button" href="assets/Shivam_Parab_4_YOE_.NET_Fullstack_Developer.pdf" target="_blank" rel="noopener">Download CV</a>
+            <a class="button hot" href="#quote">Read my story</a>
+            <a class="button" href="assets/Shivam_Parab_Resume_2027.pdf" target="_blank" rel="noopener">Download CV</a>
           </p>
         </div>
       </div>
     </section>
 
-    <!-- PROJECT 1: MotorPredict, in three steps -->
-    <section class="beat" id="work">
+    <!-- 2. THE QUOTE: the line the whole story hangs on. A signal from the chip runs through the gap between its halves. -->
+    <section class="beat" id="quote" aria-label="In one sentence">
       <div class="frame">
         <div class="copy">
-          <p class="what"><strong>MotorPredict,</strong> IoT monitoring since October 2025</p>
-          <h2>A motor warns you before it fails.</h2>
-          <p>It shakes, runs hot and draws more current. MotorPredict picks that up. I build the .NET Core services that talk to the edge sensors, normalize the readings and pass them on with low latency.</p>
-          <div class="load">
-            <label for="load-1">Load this simulated motor</label>
-            <output for="load-1" aria-live="off">60%</output>
-            <input type="range" id="load-1" data-load min="20" max="130" step="1" value="60" />
-          </div>
+          <p class="say"><span>“Everything warns you before it breaks.</span> <i id="trace" aria-hidden="true"></i><span>I write the code that listens.”</span></p>
+          <p class="after">Queries slow down, databases drift, code goes untested. Read my résumé from top to bottom and most of it is about noticing early.</p>
         </div>
       </div>
     </section>
 
-    <section class="beat across" id="store">
+    <!-- 3. AT WONDERBIZ: the trace under the quote unfolds into a landscape -->
+    <section class="beat" id="wonderbiz">
       <div class="frame">
         <div class="copy">
-          <h2>Hot readings, cold history.</h2>
+          <h2>In 2022, listening became my&nbsp;job.</h2>
           <div>
-            <p>Telemetry arrives fast and never stops. I designed the pipeline that files it by time in TimescaleDB, with PostgreSQL queries tuned for both the live view and the long trend.</p>
+            <p class="lead">That September I joined WonderBiz Technologies in Mumbai as a software engineer, and I’m still there.</p>
+            <p class="seen">Each line is one moment of a simulated system under load. The ridge is trouble building up.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="beat across" id="predict">
-      <div class="frame">
-        <div class="copy">
-          <h2>Fix it before it stops.</h2>
-          <div>
-            <p>React dashboards show vibration, temperature, current and load as they change, so maintenance teams plan the repair instead of reacting to the breakdown. It ships with Docker Compose and isn’t tied to one cloud.</p>
-            <div class="load">
-              <label for="load-2">Simulated motor load</label>
-              <output for="load-2" aria-live="off">60%</output>
-              <input type="range" id="load-2" data-load min="20" max="130" step="1" value="60" aria-describedby="verdict" />
-              <p id="verdict" role="status"></p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECT 2: Enterprise cloud web platform, in two steps -->
+    <!-- SCREENS, in two steps -->
     <section class="beat" id="platform">
       <div class="frame">
         <div class="copy">
-          <p class="what"><strong>Enterprise cloud platform,</strong> since September 2022</p>
-          <h2>It only ran on a desktop.</h2>
-          <p>I’m one of the leading engineers turning that legacy application into a responsive cloud platform for tablets and phones too, with .NET Core, React and TypeScript.</p>
+          <p class="turn">Listening starts with the people who use the software.</p>
+          <h2>This app only reached the desktop.</h2>
+          <p>I was one of the leading engineers who turned that legacy application into a responsive <strong>cloud web platform</strong>, and I architected its React and TypeScript front end.</p>
         </div>
       </div>
     </section>
@@ -135,84 +125,198 @@
       <div class="frame">
         <div class="copy">
           <h2>Now every screen keeps up.</h2>
-          <p>Azure Event Hub and Service Bus carry the data, and SignalR pushes each change to the screen as it happens. Thousands of people use it every day.</p>
-          <p>The front end performs 20% better, and the average query takes 20% less time.</p>
+          <p>SignalR pushes each change to the screen as it happens. The front end performs 20% better than before.</p>
+          <p>In the enterprise APIs I build, Azure Service Bus carries the messages and Azure Event Hub the live streams. Tuned schemas, indexes and query plans cut the average SQL Server query time by 20%.</p>
         </div>
       </div>
     </section>
 
-    <!-- PROJECT 3: palm vein recognition -->
+    <!-- MESSAGES: provisioning between the portals of the modular monolith -->
+    <section class="beat" id="sealed">
+      <div class="frame">
+        <div class="copy">
+          <p class="turn">Behind the screens, systems talk to each other. Some of it is private.</p>
+          <h2>Sealed on the way. Matched on return.</h2>
+          <p>In a .NET 10 modular monolith, the Admin and Customer Portals handle <strong>tenant provisioning</strong> asynchronously, through RabbitMQ, MassTransit and MediatR. Each acknowledgement is matched to its request by transaction ID.</p>
+          <p>Tenant data travels with <span class="nb">RSA-PSS</span> signatures and <span class="nb">OAEP-SHA256</span> encryption.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DATABASES -->
+    <section class="beat" id="migrate">
+      <div class="frame">
+        <div class="copy">
+          <p class="turn">Most systems rest on a database, and databases drift in silence.</p>
+          <h2>Nothing ships on a drifted database.</h2>
+          <p>So I built a <strong>migration engine</strong> that listens for it. It compares migration files, history and the live schema, and blocks Critical and High severity drift by default.</p>
+          <p>It’s a .NET 10 command-line tool on EF Core 10 for SQL Server and PostgreSQL, with dry runs, rollback and an audit log.</p>
+          <div class="try">
+            <label class="switch"><input type="checkbox" role="switch" id="drift" aria-describedby="gate" /> <span>Simulate schema drift</span></label>
+            <p id="gate" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE DATA -->
+    <section class="beat across" id="predict">
+      <div class="frame">
+        <div class="copy">
+          <p class="turn">Some data never stops arriving.</p>
+          <h2>Catch it while there’s time.</h2>
+          <div>
+            <p><strong>MotorPredict</strong> monitors motors as they run. I built the .NET Core services that read its edge sensors, the pipeline that files those readings by time on TimescaleDB and PostgreSQL, and the React dashboards that support predictive maintenance. It runs on Docker Compose and isn’t tied to one cloud.</p>
+            <div class="load">
+              <label for="load">Simulated motor load</label>
+              <output for="load" aria-live="off">60%</output>
+              <input type="range" id="load" min="20" max="130" step="1" value="60" aria-describedby="verdict" />
+              <p id="verdict" role="status"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CODE -->
+    <section class="beat" id="coverage">
+      <div class="frame">
+        <div class="copy">
+          <p class="turn">The quietest of them all was our own code.</p>
+          <h2>From 10% covered to 92%.</h2>
+          <p>Untested code breaks without a warning. I led the three-person team that raised our <strong>code coverage</strong> that far. Each square is one percent of the code, and the warm ones are tested.</p>
+          <p>I’ve also mentored about five junior developers, and I regularly review pull requests for secure coding and test coverage.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT IT ADDED UP TO: results and skills -->
+    <section class="paper" id="results">
+      <div class="marks" aria-hidden="true"><canvas id="print"></canvas></div>
+      <div class="head">
+        <h2>What all that listening added up to</h2>
+        <a class="button" href="assets/Shivam_Parab_Resume_2027.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+
+      <dl class="gains">
+        <div class="most"><dt><strong>Code coverage,</strong> with a team of three</dt><dd><span>10% <span class="to">to</span> <b data-from="10">92</b>%</span> <i style="--was: 10; --to: 92; --full: 100"></i></dd></div>
+        <div><dt><strong>Front-end performance,</strong> with React and TypeScript in place of the legacy desktop app</dt><dd><span>+<b>20</b>%</span> <i style="--to: 120"></i></dd></div>
+        <div><dt><strong>Average query time,</strong> with better schemas, indexes and query plans on SQL Server</dt><dd><span>−<b>20</b>%</span> <i style="--to: 80"></i></dd></div>
+        <div><dt><strong>Release cycle,</strong> with pipelines in Azure DevOps and GitHub Actions</dt><dd><span>−<b>20</b>%</span> <i style="--to: 80"></i></dd></div>
+        <div><dt><strong>Code reliability,</strong> with those same pipelines</dt><dd><span>+<b>25</b>%</span> <i style="--to: 125"></i></dd></div>
+      </dl>
+      <p class="key">Outline is before, color is after.</p>
+
+      <div class="row">
+        <div>
+          <h3>What I work with</h3>
+          <p>I enforce static analysis and vulnerability checks with SonarQube, Coverity and Black Duck, and containerize services with Docker for Azure and on-premises deployment.</p>
+        </div>
+        <dl class="skills">
+          <div><dt>Backend and architecture</dt><dd>C#, ASP.NET Core (.NET 6, 8 and 10), Entity Framework Core, RESTful Web APIs, OOP, SOLID principles, design patterns (Repository), microservices, modular monolith, CQRS, MediatR, multi-tenant systems, Serilog</dd></div>
+          <div><dt>Messaging and real-time</dt><dd>RabbitMQ, MassTransit, Azure Service Bus, Azure Event Hub, SignalR</dd></div>
+          <div><dt>Databases</dt><dd>SQL Server, PostgreSQL, TimescaleDB, schema design, indexing, query optimization, EF Core migrations</dd></div>
+          <div><dt>Frontend</dt><dd>React, TypeScript, JavaScript, Redux, AG Grid, HTML5, CSS3, responsive design</dd></div>
+          <div><dt>Cloud and DevOps</dt><dd>Microsoft Azure, Azure DevOps, GitHub Actions, CI/CD pipelines, Docker, Docker Compose, Git</dd></div>
+          <div><dt>Security and quality</dt><dd>OAuth 2.0, JWT, message signing and encryption, secure coding, xUnit, Jest, SonarQube, Coverity, Black Duck (BDBA), code review</dd></div>
+          <div><dt>Other</dt><dd>Python, SQL, Agile and Scrum, GitHub Copilot, Claude</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 4. BEFORE THIS: education, in three steps -->
+    <section class="beat" id="education">
+      <div class="frame">
+        <div class="copy">
+          <p class="turn">2018 to 2022</p>
+          <h2>Before this, I was an engineering student.</h2>
+          <p>I did my B.E. in Computer Engineering at Smt. Indira Gandhi College of Engineering, Mumbai University, and finished with a CGPA of 8.71 out of 10.</p>
+          <p>Even then, I was after the things you can’t see from the outside.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="beat" id="palm">
       <div class="frame">
         <div class="copy">
-          <p class="what"><strong>Palm vein recognition,</strong> published in IRJET</p>
-          <h2>Before motors, I read palms.</h2>
-          <p>A Raspberry Pi that recognizes people by the veins in their palm, using a convolutional auto-encoder.</p>
+          <h2>Before databases, I read palms.</h2>
+          <p>I worked on a Raspberry Pi that recognizes people by the veins in their palm, using a convolutional auto-encoder.</p>
+          <p>I also co-authored the paper, <a href="https://issuu.com/irjet/docs/irjet-v8i10181" target="_blank" rel="noopener">A Study on Palm Vein Recognition Technologies</a>, published in IRJET in October 2021.</p>
           <p class="hint"><span class="mouse">Move over</span><span class="touch">Touch</span> the hand to look under the skin.</p>
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE, SKILLS, EDUCATION -->
-    <section class="paper" id="experience">
-      <div class="marks" aria-hidden="true"><canvas id="print"></canvas></div>
-      <div class="head">
-        <h2>On paper</h2>
-        <a class="button" href="assets/Shivam_Parab_4_YOE_.NET_Fullstack_Developer.pdf" target="_blank" rel="noopener">Download CV</a>
-      </div>
-
-      <div class="row job">
-        <div>
-          <h3>Software Engineer</h3>
-          <p>WonderBiz Technologies, Mumbai<br />September 2022 to now</p>
+    <section class="beat" id="reviews">
+      <div class="frame">
+        <div class="copy">
+          <h2>Words run warm and cold, too.</h2>
+          <p>I also filtered Amazon reviews of electronics by sentiment, with natural language processing, and turned the 2011 Census of India into a Tableau dashboard.</p>
+          <p>Along the way I took on my first data science roles. They’re on the timeline, which comes next.</p>
         </div>
-        <ul>
-          <li>Build full stack enterprise and IoT applications with ASP.NET Core Web API, React, TypeScript and SQL Server, from requirements through deployment.</li>
-          <li>One of the leading engineers on two major platforms: MotorPredict and the enterprise cloud web platform.</li>
-          <li>Set up CI/CD with Azure DevOps and GitHub Actions, and static analysis with SonarQube, BDBA and Coverity to catch bugs and vulnerabilities before production.</li>
-          <li>Containerize services with Docker for cloud and on-premise deployments on Microsoft Azure.</li>
-        </ul>
       </div>
+    </section>
 
-      <div class="row">
-        <div>
-          <h3>What improved</h3>
-          <p>Outline is before, color is after.</p>
-        </div>
-        <dl class="gains">
-          <div><dt>Front-end performance</dt><dd>+20% <i style="--to: 120"></i></dd></div>
-          <div><dt>Average query time</dt><dd>−20% <i style="--to: 80"></i></dd></div>
-          <div><dt>Release cycle</dt><dd>−20% <i style="--to: 80"></i></dd></div>
-          <div><dt>Code reliability</dt><dd>+25% <i style="--to: 125"></i></dd></div>
-        </dl>
-      </div>
-
-      <div class="row">
-        <h3>Skills</h3>
-        <dl class="skills">
-          <div><dt>Languages</dt><dd>C#, TypeScript, JavaScript, SQL, Python, HTML, CSS</dd></div>
-          <div><dt>Backend</dt><dd>ASP.NET Core Web API, Entity Framework Core, RESTful APIs, microservices, xUnit</dd></div>
-          <div><dt>Frontend</dt><dd>React, Redux, SignalR, AG-Grid, component-based architecture, responsive design, Jest</dd></div>
-          <div><dt>Data</dt><dd>SQL Server, PostgreSQL, TimescaleDB, query optimization, schema design, indexing</dd></div>
-          <div><dt>Cloud and DevOps</dt><dd>Azure, Event Hub, Service Bus, Docker, Docker Compose, Azure DevOps, GitHub Actions, Git</dd></div>
-          <div><dt>Quality</dt><dd>SonarQube, BDBA, Coverity, secure coding, code review, Agile and Scrum</dd></div>
-          <div><dt>AI tools</dt><dd>GitHub Copilot, Claude</dd></div>
-        </dl>
-      </div>
-
-      <div class="row">
-        <h3>Education</h3>
-        <dl class="skills">
-          <div><dt>2018 to 2022</dt><dd>B.E. in Computer Engineering, University of Mumbai. CGPA 8.71 out of 10.</dd></div>
-          <div><dt>Research</dt><dd>Biometric authentication using convolutional auto-encoders, published in IRJET.</dd></div>
-        </dl>
-      </div>
+    <!-- 5. THE TIMELINE: a heating wire, drawn by assets/site.js, that warms up as you scroll -->
+    <section class="timeline" id="timeline">
+      <header>
+        <h2>From the first lecture to today.</h2>
+        <p class="lead">The same story, this time in order.</p>
+      </header>
+      <ol id="stops">
+        <li data-icon="book">
+          <time datetime="2018">2018</time>
+          <h3>Engineering studies begin</h3>
+          <p>I start my B.E. in Computer Engineering at Smt. Indira Gandhi College of Engineering, Mumbai University.</p>
+        </li>
+        <li data-icon="drop">
+          <time datetime="2021-08">Aug 2021</time>
+          <h3>Citizen Data Scientist, Omdena</h3>
+          <p>With more than 90 others, I work on a predictive algorithm to save water in Egypt. I gather background knowledge and analyze climate data. Until September.</p>
+        </li>
+        <li data-icon="truck">
+          <time datetime="2021-09">Sep 2021</time>
+          <h3>Data Science Intern, Agarwal Packers and Movers</h3>
+          <p>I build a data cleaning pipeline in Python and a prototype that tracks cargo live on a map.</p>
+        </li>
+        <li data-icon="paper">
+          <time datetime="2021-10">Oct 2021</time>
+          <h3>Published in IRJET</h3>
+          <p>Our paper on <a href="https://issuu.com/irjet/docs/irjet-v8i10181" target="_blank" rel="noopener">palm vein recognition</a> comes out in Volume 8, Issue 10.</p>
+        </li>
+        <li data-icon="links">
+          <time datetime="2021-11">Nov 2021</time>
+          <h3>Data Scientist, Suven Consultants and Technology</h3>
+          <p>In a team of two, I design a recommendation prototype from sentiment analysis and content-based filtering. Until January 2022.</p>
+        </li>
+        <li data-icon="leaf">
+          <time datetime="2022-05">May 2022</time>
+          <h3>Junior Machine Learning Engineer, Omdena</h3>
+          <p>With more than 20 others, I work on a benchmark for sustainability. My part is matching KPIs and named entity recognition. Until August.</p>
+        </li>
+        <li data-icon="cap">
+          <time datetime="2022">2022</time>
+          <h3>B.E. in Computer Engineering</h3>
+          <p>I graduate with a CGPA of 8.71 out of 10.</p>
+        </li>
+        <li data-icon="chip" id="joined">
+          <time datetime="2022-09">Sep 2022</time>
+          <h3>Software Engineer, WonderBiz Technologies</h3>
+          <p>I join in Mumbai. What follows is the <a href="#platform">cloud platform</a>, <a href="#sealed">tenant provisioning</a>, the <a href="#migrate">migration engine</a>, <a href="#predict">MotorPredict</a> and a move from .NET 8 to .NET 10.</p>
+        </li>
+        <li data-icon="now">
+          <time datetime="2027">Now</time>
+          <h3>Still listening</h3>
+          <p>4+ years in, I’ve led a team of three and mentored about five junior developers. The next stop is still open.</p>
+        </li>
+      </ol>
     </section>
 
     <!-- CONTACT -->
     <section class="beat" id="contact">
       <div class="frame">
         <div class="copy">
+          <p class="turn">That’s my story so far.</p>
           <h2>Say hello.</h2>
           <p class="lead">I’m open to full stack .NET and React roles in Mumbai or remote in India.</p>
           <p class="reach">
@@ -222,10 +326,10 @@
           <p class="links">
             <a href="https://linkedin.com/in/shivam-parab" target="_blank" rel="noopener">LinkedIn</a>
             <a href="https://github.com/ShivamDParab" target="_blank" rel="noopener">GitHub</a>
-            <a href="assets/Shivam_Parab_4_YOE_.NET_Fullstack_Developer.pdf" target="_blank" rel="noopener">CV</a>
+            <a href="assets/Shivam_Parab_Resume_2027.pdf" target="_blank" rel="noopener">CV</a>
           </p>
         </div>
-        <footer>© 2026 Shivam Parab</footer>
+        <footer>© 2027 Shivam Parab</footer>
       </div>
     </section>
 
